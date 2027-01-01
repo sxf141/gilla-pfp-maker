@@ -35,7 +35,7 @@
     {
       "id": "buying",
       "title": "Buying",
-      "body": "Each plan's button opens checkout through a verified payment provider. AI Pro renews monthly or yearly until you cancel; packs are one-time and do not renew."
+      "body": "This free-first launch has checkout switched off, so no plan shows a buy button and nothing can be charged yet. When sales open, AI Pro renews monthly or yearly until you cancel; packs are one-time and do not renew."
     },
     {
       "id": "compare",
@@ -53,7 +53,8 @@
             "cells": [
               "Price",
               "$0",
-              "$9/mo ($2.90 first month) or $90/yr"
+              "$9/mo ($2.90 first month) or $90/yr",
+              "$5 / $12 one-time"
             ],
             "status": "working",
             "recordKey": "pricing-price",
@@ -64,7 +65,8 @@
             "cells": [
               "Cloud ai generations",
               "None",
-              "40 a month"
+              "40 a month",
+              "10 / 30, one-time"
             ],
             "status": "working",
             "recordKey": "pricing-quota",
@@ -75,7 +77,8 @@
             "cells": [
               "Credits expire",
               "—",
-              "At the end of each cycle"
+              "At the end of each cycle",
+              "Never"
             ],
             "status": "working",
             "recordKey": "pricing-expiry",
@@ -99,7 +102,7 @@
     },
     {
       "question": "What happens when I cancel AI Pro?",
-      "answer": "You keep your monthly 40 cloud ai generations until the end of the paid period, then the plan stops renewing. Your free editor access never changes. Cancel any time from your [account page](/account/)."
+      "answer": "You keep your monthly 40 cloud ai generations until the end of the paid period, then the plan stops renewing. Your free editor access never changes. When checkout is open you cancel any time at the payment provider, or ask us through the [contact form](/contact/) and we will cancel for you."
     },
     {
       "question": "Do pack credits expire?",

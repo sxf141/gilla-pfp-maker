@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap");
 
 /* This site's stylesheet. It is the site's own file: its engineer writes the
    look here (the :root colour, font, radius and motion values, the base
@@ -19,12 +20,10 @@
   --color-muted: var(--text-muted);
   --color-line: var(--line);
   --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
   --color-accent-line: var(--accent-line);
   --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
   --color-secondary-soft: var(--secondary-soft);
   --color-secondary-line: var(--secondary-line);
   --color-ok: var(--ok);
@@ -42,4 +41,581 @@
 
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
+}
+
+/* Tokens the recipe's ten leave open, in this site's palette. */
+:root {
+  --text-muted: rgba(248, 239, 227, 0.72);
+  --accent-soft: rgba(76, 192, 106, 0.14);
+  --accent-line: #2f6b3f;
+  --secondary-soft: rgba(233, 162, 59, 0.16);
+  --secondary-line: #8a6a33;
+  --ok: #4cc06a;
+  --ok-ink: #0e2b16;
+  --ok-soft: rgba(76, 192, 106, 0.14);
+  --ok-line: #2f6b3f;
+  --warn: #e9a23b;
+  --warn-ink: #2b1c07;
+  --warn-soft: rgba(233, 162, 59, 0.16);
+  --warn-line: #8a6a33;
+  --bad: #e0654a;
+  --bad-ink: #2e120a;
+  --bad-soft: rgba(224, 101, 74, 0.16);
+  --bad-line: #93452f;
+  --radius-control: var(--radius-inner);
+}
+
+::selection {
+  background: var(--secondary-soft);
+}
+
+/* Skip link and screen-only helper. */
+.ss-skip {
+  position: absolute;
+  left: 16px;
+  top: -56px;
+  z-index: 60;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 10px 16px;
+  border-radius: var(--radius-inner);
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+.ss-skip:focus {
+  top: 12px;
+}
+.ss-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Chrome ink. */
+.ss-brand-name {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+}
+.ss-header-nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--text);
+}
+.ss-header-nav a:hover,
+.ss-header-nav a[aria-current="page"] {
+  color: var(--secondary);
+}
+.ss-header-drawer a,
+.ss-header-drop a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+.ss-header-drawer a:hover,
+.ss-header-drop a:hover {
+  color: var(--secondary);
+}
+.ss-footer a {
+  color: var(--text);
+  text-decoration: none;
+}
+.ss-footer a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+.ss-footer-head {
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.ss-footer-group {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  font-size: 14px;
+}
+.ss-footer-columns {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.ss-footer-small {
+  color: var(--text-muted);
+  font-size: 13.5px;
+}
+
+/* Hero and inner-page hero band. */
+.ss-hero-lead {
+  max-width: 74ch;
+  color: var(--text);
+  opacity: 0.92;
+  font-size: 18px;
+}
+.ss-hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.ss-hero-actions .ss-primary {
+  width: auto;
+  min-width: 200px;
+}
+
+/* Prose links and muted help text. */
+.ss-body a,
+.ss-hero-intro a,
+.ss-hero-lead a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ss-body a:hover,
+.ss-hero-intro a:hover,
+.ss-hero-lead a:hover {
+  color: #f2b559;
+}
+
+/* Tool card: the comp's three-column body (fields | canvas | export). */
+.ss-tool-body {
+  display: grid;
+  grid-template-columns: 300px 1fr 220px;
+  gap: 20px;
+  align-items: stretch;
+}
+.ss-fields {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+.ss-field-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.ss-code-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+.ss-code-row input {
+  flex: 1;
+  min-width: 0;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.ss-swatch {
+  width: 48px;
+  flex: 0 0 48px;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.ss-field-help {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 6px 0 0;
+}
+.ss-field-error {
+  color: var(--warn);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 8px 0 0;
+}
+textarea {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  color: var(--text);
+  padding: 10px 14px;
+  font-size: 16px;
+  font-family: inherit;
+  line-height: 1.5;
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  transition: border-color 0.12s ease;
+}
+textarea:hover {
+  border-color: var(--secondary);
+}
+
+/* Canvas and the signature code chip. */
+.ss-canvas-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  gap: 12px;
+  width: 100%;
+  align-content: center;
+}
+.ss-canvas {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  padding: 16px;
+  width: 100%;
+}
+.ss-canvas canvas {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  display: block;
+}
+.ss-code-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--background);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.ss-code-tag i {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--surface);
+  display: inline-block;
+  transition: background 0.15s ease;
+}
+.ss-canvas-note {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 48ch;
+  margin: 0;
+}
+/* A held-back save (no code yet, or an invalid one) stays clickable so the
+   press itself can explain what is missing, but reads as not ready. */
+.ss-primary[data-ready="false"] {
+  opacity: 0.55;
+}
+
+/* Export column: crop tiles, primary save, status line. */
+.ss-export {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: flex-end;
+}
+.ss-crop-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.ss-crop {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  overflow: hidden;
+  background: var(--surface-alt);
+  flex: 0 0 auto;
+}
+.ss-crop canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ss-crop-label {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+.ss-crop-hint {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  margin: 0;
+}
+.ss-status {
+  font-size: 14px;
+  min-height: 1.4em;
+  margin: 0;
+}
+.ss-status[data-tone="saved"] {
+  color: var(--ok);
+}
+.ss-status[data-tone="failed"] {
+  color: var(--bad);
+}
+.ss-status[data-tone="cue"] {
+  color: var(--warn);
+}
+.ss-status[data-tone="reset"] {
+  color: var(--text-muted);
+}
+.ss-hint {
+  font-size: 13.5px;
+  color: var(--secondary);
+  margin: 8px 0 0;
+}
+.ss-quiet {
+  background: transparent;
+  border: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px;
+  font-family: inherit;
+}
+.ss-quiet:hover {
+  color: var(--secondary);
+}
+
+/* Preset chips (the quick looks / example loaders). */
+.ss-presets {
+  display: grid;
+  gap: 8px;
+}
+.ss-presets-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.ss-presets-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ss-chip {
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  min-height: 40px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.ss-chip:hover {
+  border-color: var(--secondary);
+}
+.ss-chip.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.ss-chip-quiet {
+  background: transparent;
+}
+.ss-chip:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* More options fold. */
+.ss-tool-more {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.ss-tool-more summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 0;
+  color: var(--text);
+}
+.ss-tool-more summary:hover {
+  color: var(--secondary);
+}
+.ss-tool-more .ss-tool-part {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+}
+.ss-tool-more .ss-field {
+  min-width: 200px;
+  flex: 1;
+}
+
+/* Dated tables. */
+.ss-table-wrap {
+  margin: 0;
+}
+.ss-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  font-variant-numeric: tabular-nums;
+}
+.ss-table th,
+.ss-table td {
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.ss-table thead th {
+  background: var(--surface-alt);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+.ss-table tbody th[scope="row"] {
+  background: var(--surface-alt);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.ss-table-caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  font-size: 14px;
+  padding-bottom: 8px;
+}
+.ss-table-note {
+  font-size: 13px;
+  color: var(--text-muted);
+  padding-top: 8px;
+}
+.ss-table-note a {
+  color: var(--secondary);
+}
+
+/* Plan cards. */
+.ss-plan {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.ss-plan[data-featured] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.ss-plan-amount {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  font-variant-numeric: tabular-nums;
+}
+.ss-plan-period {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.ss-plan-terms {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.ss-plan-features {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14.5px;
+  display: grid;
+  gap: 6px;
+}
+.ss-plan-periods label {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.ss-plan-periods label:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Contact form. */
+.ss-contact-form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+.ss-contact-form .ss-action {
+  display: grid;
+}
+
+/* Closing action row. */
+.ss-closing-action .ss-primary {
+  width: auto;
+  min-width: 220px;
+}
+
+/* Fact cards (export facts) and the pricing paused note. */
+.ss-fact-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  padding: 18px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.ss-fact-card h3 {
+  margin: 0;
+  font-size: 16.5px;
+}
+.ss-fact-card p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+.ss-plan-note {
+  margin: 14px 0 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* The color section's swatch aside: the tool's own color math drawn as chips. */
+.ss-swatch-aside {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.ss-swatch-row {
+  display: flex;
+  gap: 10px;
+}
+.ss-swatch-chip {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-inner);
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+.ss-swatch-chip i {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+  font-variant-numeric: tabular-nums;
+}
+.ss-swatch-note {
+  color: var(--text-muted);
+  font-size: 12.5px;
 }

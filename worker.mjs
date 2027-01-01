@@ -19,6 +19,8 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleApiRequest } from "./backend/site-api.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -202,6 +204,16 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The site's own API answers before the asset layer: every /api route the
+    // plan's backend contract declares (POST /api/ai/generate, GET /api/pay/plan,
+    // GET /api/pay/status, GET /api/pay/checkout, GET /api/pay/return,
+    // GET /api/pay/portal, POST /api/pay/webhook, POST /api/_site/contact,
+    // POST /api/_site/events) dispatches in backend/site-api.mjs and is never
+    // treated as a page or fed to the slash redirect for pages.
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      const apiResponse = await handleApiRequest(request, env, ctx);
+      if (apiResponse) return apiResponse;
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
