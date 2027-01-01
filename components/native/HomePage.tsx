@@ -25,7 +25,7 @@ export default function HomePage({ route, content, config }: {
   const faq = (content.faq ?? []) as unknown as PageFaq[];
   return (
     <SiteShell>
-      <HeroTool title={content.h1} intro={content.heroText}>
+      <HeroTool id="tool" title={content.h1} intro={content.heroText}>
         <FurCodeEditor strings={strings.editor} options={EDITOR_OPTIONS} />
       </HeroTool>
       {sections.map((section) => {
@@ -78,7 +78,7 @@ export default function HomePage({ route, content, config }: {
       {!sections.some((section) => section.id === "faq") && faq.length ? (
         <FaqSection faq={faq} title={strings.legal.faqTitle} />
       ) : null}
-      <ToolClosing title={strings.closing.title} line={strings.closing.line} action={strings.closing.action} />
+      <ToolClosing title={strings.closing.title} line={strings.closing.line} action={strings.closing.action} href="#tool" />
     </SiteShell>
   );
 }

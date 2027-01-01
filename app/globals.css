@@ -186,6 +186,15 @@
 .ss-hero-lead a:hover {
   color: #f2b559;
 }
+/* A primary button written as a link keeps its own ink: the prose rules above are
+   more specific than the kit's .ss-primary rule and would paint secondary ink on
+   the accent fill, where it cannot be read. */
+.ss-body a.ss-primary,
+.ss-hero-intro a.ss-primary,
+.ss-hero-lead a.ss-primary {
+  color: var(--on-accent);
+  text-decoration: none;
+}
 
 /* Tool card: the comp's three-column body (fields | canvas | export). */
 .ss-tool-body {
@@ -545,7 +554,9 @@ textarea:hover {
 }
 .ss-plan-periods label:has(input:checked) {
   border-color: var(--accent);
-  background: var(--accent-soft);
+  /* A translucent soft fill on the dark band leaves the dark on-accent ink
+     unreadable: the selected period paints its own solid fill, like a button. */
+  background: var(--accent);
 }
 
 /* Contact form. */

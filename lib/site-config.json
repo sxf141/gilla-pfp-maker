@@ -6,379 +6,331 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Gilla PFP Maker – Match Your Fur Code and Save a PNG",
-    "description": "Enter your three-digit fur code, choose a look, preview the round crop, and save a square PNG on your device. Free, no account required.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Maker",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:53e7c3c34d168c021eb7187a4276b68f8dc408c73adffc1d488e971ed6bb592e",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Gilla PFP Maker Pricing – Free Editor, Paid AI Extras",
-    "description": "Gilla PFP Maker pricing: the fur-code editor is free on your device, and paid plans add cloud AI scenes. Monthly, yearly and one-time packs from $5.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "2e3f9d663d229f755e46fc69008b6f12f44a2e24f8592e6c5778d68af4ff4bb1",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:073e42abe7e36f4984ba4a5c42dd5696b28857e7b9368cb57811c82b771b095c",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About Gilla PFP Maker",
-    "description": "Gilla PFP Maker is an independent fan tool. Match a three-digit fur code, build your ape portrait on your own device, and save a PNG.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "227bb9e87a158d7d9bedc21c16393d8bcf43806b6a3c9a3b34a336bc2249454e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:78d2df338ccdb24aa528c827f74a7baa0ec1be684c89f2e2a46ae93f3d574b3a",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy – Gilla PFP Maker",
-    "description": "What Gilla PFP Maker stores, sends and keeps: the free editor runs on your device with nothing uploaded, and what a paid cloud generation sends.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "e7c2cca84aec85b868aa133e0fcf6aaaea23d0444c6df2fdcff6c144752487e0",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5bd749f5328736f7eb7c3a1ac780c263845682f4b53f5785609d8b14987b2415",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Gilla PFP Maker",
-    "description": "Write to the owner of Gilla PFP Maker through the message form: a wrong result, a missing feature, a billing question or a privacy request.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact Gilla PFP Maker",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4b93f6cb4d775f391cc59b8c65704679a8013b7a9b3025f949dab90c0a37fdee",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:35d8695731b0e31ba971fef830d78351f37ed46873fee9ba68c2c9f3c793a725",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use – Gilla PFP Maker",
-    "description": "The terms for using Gilla PFP Maker: an independent fan tool, a free on-device editor, paid cloud generations, and what the site is not responsible for.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Use – Gilla PFP Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "22fb4ca264ff4ba2dd178dd35257f5c49619cae84251198c3c39d444c510aa25",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b3d7162f99cd780f1867ae266e5e957a532c4423ca11f6400613423184477e21",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy – Gilla PFP Maker",
-    "description": "Which cookies Gilla PFP Maker uses: sign-in sessions for paid buyers, checkout, and nothing that tracks your free editor use.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy – Gilla PFP Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "09cb52ac7c1e97b6fc08f0932c54fea440c64db85118172bcb09fcb17b2173a2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:dd937bd650e3388d2b57c0631150f3e3f6a34f9d3ebc783693055c81ddfbc4df",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy – Gilla Pfp Maker",
-    "description": "How refunds work on Gilla Pfp Maker: cancel AI Pro anytime, refund windows for packs and unused first months, and how to ask for one.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Refund Policy – Gilla Pfp Maker",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "014f904f676a291db639b59af913d1ea1534c32b4af6a9b75ff35a6b4c6af6d4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d433b5770506c758f2a3061da1e1622083c852226324405cc26a8b3a38b355e8",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Gilla PFP Maker – Match Your Fur Code and Save a PNG",
+      "description": "Enter your three-digit fur code, choose a look, preview the round crop, and save a square PNG on your device. Free, no account required.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Maker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:53e7c3c34d168c021eb7187a4276b68f8dc408c73adffc1d488e971ed6bb592e",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Gilla PFP Maker Pricing – Free Editor, Paid AI Extras",
+      "description": "Gilla PFP Maker pricing: the fur-code editor is free on your device, and paid plans add cloud AI scenes. Monthly, yearly and one-time packs are coming soon.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "2e3f9d663d229f755e46fc69008b6f12f44a2e24f8592e6c5778d68af4ff4bb1",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:073e42abe7e36f4984ba4a5c42dd5696b28857e7b9368cb57811c82b771b095c",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Gilla PFP Maker",
+      "description": "Gilla PFP Maker is an independent fan tool. Match a three-digit fur code, build your ape portrait on your own device, and save a PNG.",
+      "index": true,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "227bb9e87a158d7d9bedc21c16393d8bcf43806b6a3c9a3b34a336bc2249454e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:78d2df338ccdb24aa528c827f74a7baa0ec1be684c89f2e2a46ae93f3d574b3a",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Gilla PFP Maker",
+      "description": "What Gilla PFP Maker stores, sends and keeps: the free editor runs on your device with nothing uploaded, and what a paid cloud generation sends.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e7c2cca84aec85b868aa133e0fcf6aaaea23d0444c6df2fdcff6c144752487e0",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5bd749f5328736f7eb7c3a1ac780c263845682f4b53f5785609d8b14987b2415",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Gilla PFP Maker",
+      "description": "Write to the owner of Gilla PFP Maker through the message form: a wrong result, a missing feature, a billing question or a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact Gilla PFP Maker",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4b93f6cb4d775f391cc59b8c65704679a8013b7a9b3025f949dab90c0a37fdee",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:35d8695731b0e31ba971fef830d78351f37ed46873fee9ba68c2c9f3c793a725",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use – Gilla PFP Maker",
+      "description": "The terms for using Gilla PFP Maker: an independent fan tool, a free on-device editor, paid cloud generations, and what the site is not responsible for.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use – Gilla PFP Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "22fb4ca264ff4ba2dd178dd35257f5c49619cae84251198c3c39d444c510aa25",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b3d7162f99cd780f1867ae266e5e957a532c4423ca11f6400613423184477e21",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy – Gilla PFP Maker",
+      "description": "Which cookies Gilla PFP Maker uses: sign-in sessions for paid buyers, checkout, and nothing that tracks your free editor use.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy – Gilla PFP Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "09cb52ac7c1e97b6fc08f0932c54fea440c64db85118172bcb09fcb17b2173a2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:dd937bd650e3388d2b57c0631150f3e3f6a34f9d3ebc783693055c81ddfbc4df",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy – Gilla Pfp Maker",
+      "description": "How refunds work on Gilla Pfp Maker: cancel AI Pro anytime, refund windows for packs and unused first months, and how to ask for one.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy – Gilla Pfp Maker",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "014f904f676a291db639b59af913d1ea1534c32b4af6a9b75ff35a6b4c6af6d4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d433b5770506c758f2a3061da1e1622083c852226324405cc26a8b3a38b355e8",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    }
+  ],
   "nav": [
-  {
-    "label": "Maker",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Maker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#241711",
-  "surface": "#33231a",
-  "text": "#f8efe3",
-  "accent": "#4cc06a",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "each page is one warm card (the tool, the plans, the form) s",
-  "navigationModel": "header with the round-crop mark, Maker / Pricing / About / C",
-  "heroComposition": "one compact headline line, then the tool card filling the sc",
-  "radiusFamily": "one 10px family on cards, inner corners (fields, buttons) at",
-  "buttonGeometry": "rectangular 44px+ tall, one filled leaf-green primary button",
-  "surfaceTreatment": "panels sit one lightness step above the cacao ground with no",
-  "backgroundTexture": "none — clean deep cacao; the swatch-chip motif carries the c",
-  "dataDisplay": "tabular numerals for codes, prices and sizes; comparisons in",
-  "iconLanguage": "2px rounded ink-line icons in the text cream color, only for",
-  "sectionSequence": [
-    "tool",
-    "opening-prose",
-    "worked-example",
-    "color-and-look",
-    "crop-and-export",
-    "mobile-troubleshooting",
-    "faq"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the coat color and chip crossfade in 150ms when a code valid",
-    "the round-crop tile mirrors canvas edits immediately with a",
-    "section content fades up 8px on scroll, reduced-motion shows"
-  ],
-  "typeScale": 1.45,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 70,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#241711",
     "surface": "#33231a",
     "text": "#f8efe3",
     "accent": "#4cc06a",
-    "secondary": "#e9a23b",
-    "gradient": {
-      "angle": 165,
-      "from": "#292b1c",
-      "to": "#304a2c"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "each page is one warm card (the tool, the plans, the form) s",
+    "navigationModel": "header with the round-crop mark, Maker / Pricing / About / C",
+    "heroComposition": "one compact headline line, then the tool card filling the sc",
+    "radiusFamily": "one 10px family on cards, inner corners (fields, buttons) at",
+    "buttonGeometry": "rectangular 44px+ tall, one filled leaf-green primary button",
+    "surfaceTreatment": "panels sit one lightness step above the cacao ground with no",
+    "backgroundTexture": "none — clean deep cacao; the swatch-chip motif carries the c",
+    "dataDisplay": "tabular numerals for codes, prices and sizes; comparisons in",
+    "iconLanguage": "2px rounded ink-line icons in the text cream color, only for",
+    "sectionSequence": [
+      "tool",
+      "opening-prose",
+      "worked-example",
+      "color-and-look",
+      "crop-and-export",
+      "mobile-troubleshooting",
+      "faq"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the coat color and chip crossfade in 150ms when a code valid",
+      "the round-crop tile mirrors canvas edits immediately with a",
+      "section content fades up 8px on scroll, reduced-motion shows"
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 70,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#241711",
+      "surface": "#33231a",
+      "text": "#f8efe3",
+      "accent": "#4cc06a",
+      "secondary": "#e9a23b",
+      "gradient": {
+        "angle": 165,
+        "from": "#292b1c",
+        "to": "#304a2c"
+      },
+      "font": "'Figtree', sans-serif",
+      "headingFont": "'Bricolage Grotesque', sans-serif"
     },
-    "font": "'Figtree', sans-serif",
-    "headingFont": "'Bricolage Grotesque', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact h1 line at display size, no eyebrow, no badge, t",
-    "tool": "one swatch-card frame: inputs and selects on the left, canva",
-    "controls": "primary button: solid leaf-green fill, dark green label, 6px"
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.25
+    "variantDefaults": {
+      "hero": "one compact h1 line at display size, no eyebrow, no badge, t",
+      "tool": "one swatch-card frame: inputs and selects on the left, canva",
+      "controls": "primary button: solid leaf-green fill, dark green label, 6px"
     },
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your fur code, one exact coat.",
-    "lede": "Type your three-digit code, pose your ape, and save a square PNG straight to your phone — free, no account."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.25
       },
-      {
-        "type": "tool",
-        "variant": "one warm swatch-card frame on the cacao ground: fur-code inp",
-        "capability": "fur-code-editor",
-        "motion": "the coat color and the chip transition in 150ms when the cod"
-      },
-      {
-        "type": "prose",
-        "variant": "short opening under the tool: what the page does in two sent"
-      },
-      {
-        "type": "steps",
-        "variant": "a worked example told as the tool's own story: code 049 in,",
-        "source": "worked-example"
-      },
-      {
-        "type": "prose",
-        "variant": "reading column with a swatch-row aside showing three example",
-        "source": "color-and-look"
-      },
-      {
-        "type": "cards",
-        "variant": "a short list styled as export facts, one card per fact, no i",
-        "source": "crop-and-export"
-      },
-      {
-        "type": "prose",
-        "variant": "reading column, quiet",
-        "source": "mobile-troubleshooting"
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your fur code, one exact coat.",
+      "lede": "Type your three-digit code, pose your ape, and save a square PNG straight to your phone — free, no account."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -386,32 +338,38 @@
           "type": "nav"
         },
         {
+          "type": "tool",
+          "variant": "one warm swatch-card frame on the cacao ground: fur-code inp",
+          "capability": "fur-code-editor",
+          "motion": "the coat color and the chip transition in 150ms when the cod"
+        },
+        {
           "type": "prose",
-          "variant": "one-line page opening under the h1, reading column"
+          "variant": "short opening under the tool: what the page does in two sent"
+        },
+        {
+          "type": "steps",
+          "variant": "a worked example told as the tool's own story: code 049 in,",
+          "source": "worked-example"
+        },
+        {
+          "type": "prose",
+          "variant": "reading column with a swatch-row aside showing three example",
+          "source": "color-and-look"
         },
         {
           "type": "cards",
-          "variant": "tier cards side by side at 1440px: Free, AI Pro (monthly/yea",
-          "source": "plans"
+          "variant": "a short list styled as export facts, one card per fact, no i",
+          "source": "crop-and-export"
         },
         {
           "type": "prose",
-          "variant": "short trust note under the cards, reading column",
-          "source": "buying"
-        },
-        {
-          "type": "table",
-          "variant": "comparison table, header row in the surface tone, recommende",
-          "source": "compare"
-        },
-        {
-          "type": "prose",
-          "variant": "reading column",
-          "source": "try-free-first"
+          "variant": "reading column, quiet",
+          "source": "mobile-troubleshooting"
         },
         {
           "type": "faq",
-          "variant": "collapsed billing, cancelling and refund questions"
+          "source": "faq"
         },
         {
           "type": "footer"
@@ -419,512 +377,575 @@
       ]
     }
   },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "variant": "reading column, quiet",
-          "source": "how-it-works"
-        },
-        {
-          "type": "prose",
-          "variant": "reading column, quiet",
-          "source": "what-it-does-not-do"
-        },
-        {
-          "type": "prose",
-          "variant": "reading column ending with the contact link in its own sente",
-          "source": "who-runs-it"
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "one-line page opening under the h1, reading column"
+          },
+          {
+            "type": "cards",
+            "variant": "tier cards side by side at 1440px: Free, AI Pro (monthly/yea",
+            "source": "plans"
+          },
+          {
+            "type": "prose",
+            "variant": "short trust note under the cards, reading column",
+            "source": "buying"
+          },
+          {
+            "type": "table",
+            "variant": "comparison table, header row in the surface tone, recommende",
+            "source": "compare"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column",
+            "source": "try-free-first"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed billing, cancelling and refund questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column, quiet",
+            "source": "how-it-works"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column, quiet",
+            "source": "what-it-does-not-do"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column ending with the contact link in its own sente",
+            "source": "who-runs-it"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "variant": "aside beside the form",
+                "source": "what-to-write",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "reading column, quiet",
+            "source": "what-we-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "dataGrid",
+            "variant": "the plan's key facts as label/value rows: plan, cloud genera",
+            "source": "what-you-see"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column, quiet",
+            "source": "no-account-needed"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "free-editor"
+          },
+          {
+            "type": "prose",
+            "source": "paid-cloud-generations"
+          },
+          {
+            "type": "prose",
+            "source": "contact-messages"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "the-service"
+          },
+          {
+            "type": "prose",
+            "source": "paid-generations"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "no-affiliation"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "table",
+            "variant": "small cookie table, mobilePresentation scroll",
+            "source": "cookies-we-use"
+          },
+          {
+            "type": "prose",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-you-can-buy"
+          },
+          {
+            "type": "prose",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "source": "refund-eligibility"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-ask"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "fur-code-editor",
+      "title": "Gilla PFP Maker",
+      "jtbd": "Match a three-digit fur code to its color, compose the chosen pose, face, wear and scene from an original licensed layered 2D ape artwork on a browser canvas, and encode a square PNG at 512 or 1024 pixels for local download.",
+      "inputs": [
         {
-          "type": "nav"
+          "id": "furcode",
+          "kind": "text",
+          "label": "Fur code",
+          "required": true
         },
         {
-          "type": "row",
-          "children": [
+          "id": "pose",
+          "kind": "select",
+          "label": "Pose",
+          "options": [
             {
-              "type": "prose",
-              "variant": "aside beside the form",
-              "source": "what-to-write",
-              "span": 5
+              "value": "idle",
+              "label": "Idle"
+            },
+            {
+              "value": "wave",
+              "label": "Wave"
+            },
+            {
+              "value": "chest-beat",
+              "label": "Chest beat"
             }
           ]
         },
         {
-          "type": "prose",
-          "variant": "reading column, quiet",
-          "source": "what-we-cannot-help-with"
+          "id": "face",
+          "kind": "select",
+          "label": "Face",
+          "options": [
+            {
+              "value": "neutral",
+              "label": "Neutral"
+            },
+            {
+              "value": "talking",
+              "label": "Talking"
+            },
+            {
+              "value": "grin",
+              "label": "Grin"
+            }
+          ]
         },
         {
-          "type": "footer"
+          "id": "wear",
+          "kind": "select",
+          "label": "Wear",
+          "options": [
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "propeller-hat",
+              "label": "Propeller hat"
+            },
+            {
+              "value": "banana-chain",
+              "label": "Banana chain"
+            }
+          ]
+        },
+        {
+          "id": "scene",
+          "kind": "select",
+          "label": "Scene",
+          "options": [
+            {
+              "value": "plain-light",
+              "label": "Plain light"
+            },
+            {
+              "value": "studio",
+              "label": "Studio"
+            },
+            {
+              "value": "rays",
+              "label": "Rays"
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "kind": "select",
+          "label": "Export size",
+          "options": [
+            {
+              "value": "512",
+              "label": "512 px"
+            },
+            {
+              "value": "1024",
+              "label": "1024 px"
+            }
+          ]
         }
-      ]
-    }
-  },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "dataGrid",
-          "variant": "the plan's key facts as label/value rows: plan, cloud genera",
-          "source": "what-you-see"
-        },
-        {
-          "type": "prose",
-          "variant": "reading column, quiet",
-          "source": "no-account-needed"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "free-editor"
-        },
-        {
-          "type": "prose",
-          "source": "paid-cloud-generations"
-        },
-        {
-          "type": "prose",
-          "source": "contact-messages"
-        },
-        {
-          "type": "prose",
-          "source": "changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "the-service"
-        },
-        {
-          "type": "prose",
-          "source": "paid-generations"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "no-affiliation"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "table",
-          "variant": "small cookie table, mobilePresentation scroll",
-          "source": "cookies-we-use"
-        },
-        {
-          "type": "prose",
-          "source": "managing-cookies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-you-can-buy"
-        },
-        {
-          "type": "prose",
-          "source": "cancelling"
-        },
-        {
-          "type": "prose",
-          "source": "refund-eligibility"
-        },
-        {
-          "type": "prose",
-          "source": "how-to-ask"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [],
-  "toolSpecs": [
-  {
-    "id": "fur-code-editor",
-    "title": "Gilla PFP Maker",
-    "jtbd": "Match a three-digit fur code to its color, compose the chosen pose, face, wear and scene from an original licensed layered 2D ape artwork on a browser canvas, and encode a square PNG at 512 or 1024 pixels for local download.",
-    "inputs": [
-      {
-        "id": "furcode",
-        "kind": "text",
-        "label": "Fur code",
-        "required": true
+      ],
+      "output": {
+        "label": "Square PNG",
+        "description": "A 512 or 1024 pixel square PNG encoded locally and downloaded to the visitor's device, with the round-crop tile previewing how it looks in a chat profile picture"
       },
-      {
-        "id": "pose",
-        "kind": "select",
-        "label": "Pose",
-        "options": [
-          {
-            "value": "idle",
-            "label": "Idle"
+      "acceptance": [
+        {
+          "id": "code-maps-color",
+          "given": {
+            "furcode": "049"
           },
-          {
-            "value": "wave",
-            "label": "Wave"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "#049 coat applied to canvas within one second, no network request"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "compose-and-crop",
+          "given": {
+            "furcode": "049",
+            "pose": "wave",
+            "scene": "plain-light"
           },
-          {
-            "value": "chest-beat",
-            "label": "Chest beat"
-          }
-        ]
-      },
-      {
-        "id": "face",
-        "kind": "select",
-        "label": "Face",
-        "options": [
-          {
-            "value": "neutral",
-            "label": "Neutral"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "canvas shows the wave pose with raised arm"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "export-512",
+          "given": {
+            "furcode": "049",
+            "size": "512"
           },
-          {
-            "value": "talking",
-            "label": "Talking"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "512x512 PNG downloads with the composed pixels, no watermark, no sign-in"
+            }
+          ]
+        },
+        {
+          "id": "export-1024",
+          "given": {
+            "furcode": "049",
+            "size": "1024"
           },
-          {
-            "value": "grin",
-            "label": "Grin"
-          }
-        ]
-      },
-      {
-        "id": "wear",
-        "kind": "select",
-        "label": "Wear",
-        "options": [
-          {
-            "value": "none",
-            "label": "None"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1024x1024 PNG downloads with the composed pixels"
+            }
+          ]
+        },
+        {
+          "id": "invalid-code",
+          "given": {
+            "furcode": "12X"
           },
-          {
-            "value": "propeller-hat",
-            "label": "Propeller hat"
-          },
-          {
-            "value": "banana-chain",
-            "label": "Banana chain"
-          }
-        ]
-      },
-      {
-        "id": "scene",
-        "kind": "select",
-        "label": "Scene",
-        "options": [
-          {
-            "value": "plain-light",
-            "label": "Plain light"
-          },
-          {
-            "value": "studio",
-            "label": "Studio"
-          },
-          {
-            "value": "rays",
-            "label": "Rays"
-          }
-        ]
-      },
-      {
-        "id": "size",
-        "kind": "select",
-        "label": "Export size",
-        "options": [
-          {
-            "value": "512",
-            "label": "512 px"
-          },
-          {
-            "value": "1024",
-            "label": "1024 px"
-          }
-        ]
-      }
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "error message tied to the fur-code field, canvas keeps previous coat"
+            },
+            {
+              "kind": "contains",
+              "value": "save button stays disabled until a valid code is entered"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "No upload, no account, no counter on the free lane; a cloud AI generation, sold on paid plans only, is the only lane that sends anything to the server."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Match a three-digit fur code to its color, compose the chosen pose, face, wear and scene from an original licensed layered 2D ape artwork on a browser canvas, and encode a square PNG at 512 or 1024 pixels for local download."
     ],
-    "output": {
-      "label": "Square PNG",
-      "description": "A 512 or 1024 pixel square PNG encoded locally and downloaded to the visitor's device, with the round-crop tile previewing how it looks in a chat profile picture"
-    },
-    "acceptance": [
-      {
-        "id": "code-maps-color",
-        "given": {
-          "furcode": "049"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "#049 coat applied to canvas within one second, no network request"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "compose-and-crop",
-        "given": {
-          "furcode": "049",
-          "pose": "wave",
-          "scene": "plain-light"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "canvas shows the wave pose with raised arm"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "export-512",
-        "given": {
-          "furcode": "049",
-          "size": "512"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "512x512 PNG downloads with the composed pixels, no watermark, no sign-in"
-          }
-        ]
-      },
-      {
-        "id": "export-1024",
-        "given": {
-          "furcode": "049",
-          "size": "1024"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1024x1024 PNG downloads with the composed pixels"
-          }
-        ]
-      },
-      {
-        "id": "invalid-code",
-        "given": {
-          "furcode": "12X"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "error message tied to the fur-code field, canvas keeps previous coat"
-          },
-          {
-            "kind": "contains",
-            "value": "save button stays disabled until a valid code is entered"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "No upload, no account, no counter on the free lane; a cloud AI generation, sold on paid plans only, is the only lane that sends anything to the server."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Match a three-digit fur code to its color, compose the chosen pose, face, wear and scene from an original licensed layered 2D ape artwork on a browser canvas, and encode a square PNG at 512 or 1024 pixels for local download."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": null,
   "assetPlan": [
-  {
-    "path": "/images/entities/pricing-price.svg",
-    "subject": "Price",
-    "purpose": "",
-    "alt": "Price",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-quota.svg",
-    "subject": "Cloud ai generations",
-    "purpose": "",
-    "alt": "Cloud ai generations",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-quota",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pricing-expiry.svg",
-    "subject": "Credits expire",
-    "purpose": "",
-    "alt": "Credits expire",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pricing-expiry",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/pricing-price.svg",
+      "subject": "Price",
+      "purpose": "",
+      "alt": "Price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-quota.svg",
+      "subject": "Cloud ai generations",
+      "purpose": "",
+      "alt": "Cloud ai generations",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-quota",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pricing-expiry.svg",
+      "subject": "Credits expire",
+      "purpose": "",
+      "alt": "Credits expire",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pricing-expiry",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#241711; --surface:#33231a; --surface-alt:#3e2b1f;\n  --text:#f8efe3; --accent:#4cc06a; --on-accent:#0e2b16;\n  --secondary:#e9a23b; --line:#5a4030; --radius:10px; --radius-inner:6px;\n}\nhtml{background:var(--background);color:var(--text);}\nbody{font-family:'Figtree',sans-serif;font-size:17px;line-height:1.55;}\nh1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.015em;}\n:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}\n \n \nbutton.ss-primary{border:0;border-radius:var(--radius-inner);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:16px;min-height:48px;padding:12px 20px;cursor:pointer;width:100%;transition:background .12s ease,opacity .12s ease;}\nbutton.ss-primary:hover{background:#5ad47a;}\nbutton.ss-primary:active{background:#3aa257;}\nbutton.ss-primary[disabled],button.ss-primary[aria-disabled=\"true\"]{opacity:.4;cursor:not-allowed;}\nbutton.ss-primary[aria-disabled=\"true\"]:hover{background:var(--accent);}\n \nbutton.ss-secondary,a.ss-secondary{background:transparent;border:1px solid var(--line);border-radius:var(--radius-inner);color:var(--text);min-height:44px;padding:10px 16px;}\nbutton.ss-secondary:hover,a.ss-secondary:hover{border-color:var(--secondary);color:var(--secondary);}\n \ninput[type=text],input[type=number],select{appearance:none;-webkit-appearance:none;background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius-inner);color:var(--text);padding:10px 14px;font-size:16px;min-height:44px;width:100%;transition:border-color .12s ease,background .12s ease;}\n.ss-select{position:relative;display:block;}\n.ss-select svg{position:absolute;right:12px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--secondary);}\ninput:hover,select:hover{border-color:var(--secondary);background:#473224;}\ninput:active,select:active{background:#33231a;}\ninput:disabled,select:disabled{opacity:.45;cursor:not-allowed;}\nselect option{background:var(--surface);color:var(--text);}\n \ninput[type=range]{appearance:none;height:44px;background:transparent;}\ninput[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--line);border-radius:2px;}\ninput[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent);margin-top:-9px;}\n \n.ss-drop{border:2px dashed var(--line);border-radius:var(--radius-inner);padding:24px;text-align:center;transition:border-color .12s ease,background .12s ease;}\n.ss-drop:hover,.ss-drop.dragover{border-color:var(--accent);background:#473224;}\n \n.ss-error{color:var(--secondary);font-size:14px;font-weight:500;}\n \n.ss-tool{background:var(--surface);border-radius:var(--radius);padding:24px;border:1px solid var(--line);}\n@media (max-width:900px){ .ss-tool{padding:18px;} .ss-tool-body{grid-template-columns:1fr;} .ss-tool select,.ss-tool input,.ss-tool button{width:100%;} }\n \n.ss-swatch{min-width:44px;min-height:44px;border-radius:var(--radius-inner);border:1px solid var(--line);}\n@media (prefers-reduced-motion: reduce){ *{transition:none !important;animation:none !important;} }",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "fur-code-editor"
+    "executableCapabilityIds": [
+      "fur-code-editor"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Maker",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refund Policy",
-        "href": "/refund/"
-      }
-    ]
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Maker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Gilla PFP Maker is an independent fan tool run by its owner and is not affiliated with or endorsed by GILLA. Free portraits are made on your own device; cloud AI generations are available on paid plans only.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ],
+    "reviewPricing": true
   }
-],
-  "footerNote": "Gilla PFP Maker is an independent fan tool run by its owner and is not affiliated with or endorsed by GILLA. Free portraits are made on your own device; cloud AI generations are available on paid plans only."
 }

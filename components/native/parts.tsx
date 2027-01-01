@@ -134,14 +134,14 @@ export function FaqSection({ faq, title, lead }: { faq: PageFaq[]; title: string
   );
 }
 
-/** Close-out band that returns to the free editor. */
-export function ToolClosing({ title, line, action }: { title: string; line: string; action: string }) {
+/** Close-out band that returns to the free editor; href lets the page that holds the tool link back to it in place. */
+export function ToolClosing({ title, line, action, href = "/" }: { title: string; line: string; action: string; href?: string }) {
   return (
     <Closing
       id="back-to-tool"
       title={title}
       line={line}
-      action={<a className="ss-primary" href="/">{action}</a>}
+      action={<a className="ss-primary" href={href}>{action}</a>}
     />
   );
 }
