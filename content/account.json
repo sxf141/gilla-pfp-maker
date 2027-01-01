@@ -1,0 +1,34 @@
+{
+  "title": "Account – Gilla PFP Maker",
+  "description": "Sign in to see your plan, your remaining cloud generations and your receipts. Cancel AI Pro here any time.",
+  "h1": "Account",
+  "heroText": "This page is for signed-in buyers. The free editor needs no account: you can match a fur code and save a PNG without signing in.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-you-see",
+      "title": "What you see here",
+      "body": "After sign-in, your account page shows your current plan, how many cloud ai generations you have left this cycle, and your receipts.",
+      "items": [
+        {
+          "title": "Cancel or change plan",
+          "body": "Cancel AI Pro or switch between monthly and yearly here. Cancelling keeps your remaining generations until the end of the paid period."
+        },
+        {
+          "title": "Out of generations",
+          "body": "When this cycle's 40 cloud ai generations are used, the tool says so plainly and shows your options: buy a pack, move to a bigger cycle, or use the free editor on your device."
+        }
+      ]
+    },
+    {
+      "id": "no-account-needed",
+      "title": "No account needed to make a picture",
+      "body": "Sign-in exists only for paid cloud generations. Your free, on-device results are never tied to a login — go straight to [the editor](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Account – Gilla PFP Maker"
+  }
+}

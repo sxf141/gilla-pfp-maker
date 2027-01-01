@@ -1,0 +1,67 @@
+{
+  "title": "About Gilla PFP Maker",
+  "description": "Gilla PFP Maker is an independent fan tool. Match a three-digit fur code, build your ape portrait on your own device, and save a PNG.",
+  "h1": "About Gilla PFP Maker",
+  "heroText": "Gilla PFP Maker is an independent fan tool run by its owner. It is for players of the game who want a profile picture of the gilla player model that matches their in-game fur code, without signing up for anything first.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a picture is made",
+      "body": "You type your three-digit fur code and pick a pose, face, wear and scene. The tool reads that code, paints each body part its game color, composes the picture on a canvas in your browser, and hands you a square PNG at 512 or 1024 image dimensions.",
+      "items": [
+        {
+          "title": "The code",
+          "body": "Each digit sits on a scale of 0 to 9 for red, green and blue. A leading zero counts as a digit: 040 is a valid code, not 40. The face, chest and palms stay grey, as in the game."
+        },
+        {
+          "title": "Where it runs",
+          "body": "The free editor runs on your own device, in a current browser. The finished file is a local export: it saves straight to your phone or computer and is never uploaded anywhere."
+        },
+        {
+          "title": "The cloud option",
+          "body": "A paid cloud generation uses a stronger cloud model to paint your ape into a full scene from the same code. That run sends your input to the site's server; the free result never leaves your device."
+        }
+      ]
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "The site is a profile-picture maker and stops there on purpose.",
+      "items": [
+        {
+          "title": "No game files",
+          "body": "It does not read, modify or touch your game installation, saves or account. Everything happens from the code you type in."
+        },
+        {
+          "title": "No claims about the game",
+          "body": "It is a fan work. It is not made by, endorsed by or affiliated with the developers of the game."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "Gilla PFP Maker is run by its owner, one person who built it because the game's color codes are hard to match by eye. Questions and corrections go through the message form on the [contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my ape look tiny in Discord chat?",
+      "answer": "Discord shows profile pictures at a small chat size, about 32 pixels, so fine details disappear. Pick a strong pose and clear color contrast, and check the round preview before you save, because most platforms crop avatars into circles. Or make a bigger picture in the [free editor](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About Gilla PFP Maker",
+    "author": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    }
+  }
+}

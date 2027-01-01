@@ -1,0 +1,222 @@
+{
+  "title": "Gilla PFP Maker – Match Your Fur Code and Save a PNG",
+  "description": "Enter your three-digit fur code, choose a look, preview the round crop, and save a square PNG on your device. Free, no account required.",
+  "h1": "Gilla PFP Maker",
+  "heroText": "Gilla PFP Maker turns the three-digit fur code you already know into a clean square avatar you can set on any app. The editor below runs entirely on your own device: no account, no watermark, no upload, and the finished square PNG downloads straight from your mobile browser. The free editor does the whole core job. Paid plans exist for one extra thing — putting your fur-code ape into an AI-generated scene with a stronger cloud model — and are described on [the pricing page](/pricing/).",
+  "ctas": [
+    {
+      "label": "Start matching your fur code",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what paid plans add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "editor",
+      "title": "How the editor works",
+      "body": "Gilla PFP Maker is a single-page 2D editor: it matches your fur code to its color, composes your ape from an original licensed layered artwork, and encodes the finished picture in your browser. Nothing you type or compose is sent anywhere — the export happens on the same device you are reading this on.",
+      "items": [
+        {
+          "title": "Enter your fur code",
+          "body": "Type the three-digit code that matches your ape's fur color. The canvas recolors the artwork to that exact color as you type, so you can check it against the game before you go further."
+        },
+        {
+          "title": "Pick pose, face, wear and scene",
+          "body": "Compose the look from the layered artwork: a pose such as the wave pose, a face, wearable items, and a scene behind your ape. Each choice is a layer the editor stacks for you."
+        },
+        {
+          "title": "Check the round crop",
+          "body": "Most chat apps show a circle. The editor shows the round crop in a small preview tile so you can see what friends will actually see before you save."
+        },
+        {
+          "title": "Download the square PNG",
+          "body": "Export a square PNG at 512 or 1024 pixels. The file is encoded on your device and saved to your downloads — nothing is uploaded at any point in the free path."
+        },
+        {
+          "title": "No plug-ins needed",
+          "body": "The editor draws on a plain browser canvas — no WebGL, no 3D graphics chip — so it also works on phones and older devices where three-dimensional editors fail to load."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: fur code 049 with the wave pose",
+      "body": "Here is a complete run through Gilla PFP Maker with a real input, so you can compare every screen you see against a checked result before you save your own. The example uses fur code 049, the wave pose, a neutral scene, and a 512-pixel export, and ends with a checked result: a square file, 512 by 512 pixels, a plain light background, the full wave pose inside the round crop, and a coat color that matches your in-game ape side by side.",
+      "items": [
+        {
+          "title": "Limits of the example",
+          "body": "A full Gilla PFP Maker run takes about a minute once you know your code. The example is composed from an original licensed 2D ape artwork, not from any game's 3D model, so proportions differ slightly from what you see in-game. The layers available — poses, faces, wear and scenes — are the set the editor ships with; it does not import screenshots or custom art. If any of the five checks fails at the end, redo that step rather than saving anyway."
+        },
+        {
+          "title": "If the color looks slightly off",
+          "body": "Re-read the code digit by digit. 049 and 045 differ only in the middle digit but map to different coats. The recolor is exact to the code you type, so a mismatch is almost always in the input, not the editor. Run the same five steps with your own code and you have a saved, verified square PNG in about a minute."
+        }
+      ],
+      "steps": [
+        {
+          "title": "1. Open the editor and type 049",
+          "body": "With the page freshly loaded, type 049 into the fur-code field. The ape on the canvas switches to the matching gray-blue coat color within the same second. Check point: if the canvas color does not match what you see in the game, stop here — a mistyped digit is the single most common reason a finished avatar looks like someone else's ape."
+        },
+        {
+          "title": "2. Choose the wave pose",
+          "body": "Open the pose layer and select the wave pose. The ape raises one arm, which keeps the silhouette readable even at the small sizes chat apps use. A busier pose can read as a blob once the picture is squeezed into a 40-pixel circle."
+        },
+        {
+          "title": "3. Keep the first scene",
+          "body": "The default scene is a plain, light background. For a first save, keep it: plain backgrounds give the strongest background contrast against both dark and light app themes, and they make the fur color itself the thing your eye lands on."
+        },
+        {
+          "title": "4. Preview the round crop",
+          "body": "Look at the small round-crop tile beside the canvas. In this example the raised arm sits fully inside the circle and the head fills the upper half. If your ape's ears or hand touch the circle edge, nudge the pose or scene until the tile reads cleanly — this preview is exactly what a chat app will crop to."
+        },
+        {
+          "title": "5. Export at 512 pixels and verify",
+          "body": "Choose 512 pixels and press the export button. Your device saves a square PNG (512 by 512) to your downloads folder with no watermark. Verify it: open the file from your gallery or file manager, confirm it is a perfect square, zoom in to check the fur color against the game once more, and only then set it as your profile picture."
+        }
+      ]
+    },
+    {
+      "id": "color-and-look",
+      "title": "One fur code, one exact color",
+      "body": "Your three-digit fur code is the identity of this avatar, so Gilla PFP Maker treats it as an exact value rather than a suggestion: the code selects one specific coat color, and the layered artwork is recolored to that value on the canvas. Spend your adjustment time on contrast and wear, not on the color — the code has already decided the color, and that is what keeps the avatar recognizable.",
+      "items": [
+        {
+          "title": "The code maps to one color",
+          "body": "Each valid three-digit code corresponds to a single fur color from the game's palette. Type 000 and you get one coat; type 049 and you get another. There is no color slider to nudge, by design — the whole point is that the picture matches your in-game ape, not a nicer-looking approximation of it."
+        },
+        {
+          "title": "Why we do not approximate",
+          "body": "Friends recognize you by that coat color at a glance in a tiny chat circle. A close-but-not-exact shade is exactly what makes an avatar read as 'someone with a similar ape'. Matching the code exactly is what makes it read as you."
+        },
+        {
+          "title": "Choose wear that keeps the coat visible",
+          "body": "The wear layer adds hats, glasses and other items. One or two items keep the avatar distinctive; covering the head and body both hides the very color your friends use to recognize you. If an item hides most of the coat, try a smaller item instead."
+        },
+        {
+          "title": "Background contrast beats decoration",
+          "body": "Pick a scene whose background color sits far from your coat color. A pale coat on a pale background, or a dark coat on a dark scene, loses its outline in the round crop at small sizes. The plain light default scene works for most coats; if your ape is very light, switch to a darker scene instead."
+        },
+        {
+          "title": "An original artwork, honestly labeled",
+          "body": "The layered ape artwork is original and licensed for this editor. Gilla PFP Maker is an independent fan tool and is not affiliated with, endorsed by, or connected to the game or its creators — the avatar you save is your own composition made with original art."
+        },
+        {
+          "title": "Same code, same result, every device",
+          "body": "Because the color comes from the code rather than from a camera, a screenshot or a 3D renderer, the same code produces the same coat on every phone and computer. Colors that depend on rendering shift between screens; this one does not."
+        }
+      ]
+    },
+    {
+      "id": "crop-and-export",
+      "title": "Round-crop preview and square PNG export",
+      "body": "The last two decisions — what the circle cuts off and how large the file is — are where most avatar saves go wrong. This editor makes both explicit before you commit, and a 30-second checklist closes them out: the fur code matches the game, the pose sits inside the round-crop tile, the scene contrasts with the coat, the size reads 512 or 1024, and the saved file opens as a square. Five passes, then set it and move on.",
+      "items": [
+        {
+          "title": "Why the round crop matters",
+          "body": "Discord, WhatsApp, iMessage and most game launchers crop profile pictures to a circle and then shrink them. A wide pose gets its edges clipped, and detail at the corners disappears entirely. The round-crop tile shows you that final framing while you can still change it."
+        },
+        {
+          "title": "What fits in the circle",
+          "body": "Keep the head in the upper half of the canvas and keep raised limbs — like the wave pose's arm — inside the circle's edge. Anything the circle touches gets visibly cut in the small preview, and that cut is exactly what your friends see."
+        },
+        {
+          "title": "512 or 1024 pixels",
+          "body": "Export at 512 pixels for chat apps and profile fields: it is a small, fast file that every app accepts. Choose 1024 pixels when a platform asks for higher resolution or when you want headroom for future crops. Both exports are square PNGs with no watermark."
+        },
+        {
+          "title": "The file stays yours, locally",
+          "body": "The PNG is encoded in your own browser and saved straight to your device. The free path never uploads your picture, stores it, or puts a watermark on it — you can verify this by exporting with your connection switched off, and it will still save."
+        },
+        {
+          "title": "Saving on a phone",
+          "body": "On a mobile browser, the export saves like any other download: on Android it lands in your Downloads folder, on iPhone Safari offers it to your Files or Photos. If your phone browser instead opens the image in a tab, long-press it and choose the save option from the menu."
+        },
+        {
+          "title": "Set it as your profile picture",
+          "body": "Open the app whose avatar you are changing, start its picture picker, and choose the saved file from your gallery. Because the file is already square, no app-side cropping or zooming is needed — what you previewed is what goes live. If a platform ever rejects the file, re-export at the other size first: acceptance rules differ more by size than by anything else in the file."
+        }
+      ]
+    },
+    {
+      "id": "mobile-troubleshooting",
+      "title": "Fixing saves and display on a phone",
+      "body": "Gilla PFP Maker is built mobile-first, and most problems on a phone have a short, known fix. Work down this list before assuming anything is broken — nine in ten phone problems end at the first two items here: a blocked download prompt, or a file sitting in Files instead of Photos.",
+      "items": [
+        {
+          "title": "The save button does nothing",
+          "body": "Some mobile browsers block automatic downloads on first use. Look for a permission prompt near the address bar and allow downloads for this site, then export again. If the file opens in a new tab instead of saving, long-press the image and pick the save or download option."
+        },
+        {
+          "title": "iPhone: the file goes to Files, not Photos",
+          "body": "Safari on iOS saves downloads to the Files app by default. Open Files, locate the PNG, then use the share sheet to save it to Photos if your gallery is where you pick avatars from. Both routes keep the file square and untouched."
+        },
+        {
+          "title": "The page feels slow on an older phone",
+          "body": "The editor does not use your device's 3D graphics chip, so it runs on hardware that three-dimensional avatar sites fail on. If it is still slow, close other tabs — the canvas holds your composed layers in memory, and a crowded browser is the usual cause."
+        },
+        {
+          "title": "The round-crop tile looks wrong after rotating the phone",
+          "body": "Rotate back to portrait, which the editor is laid out for, and re-check the tile. The composition and the preview are the same in both orientations; only the layout shifts."
+        },
+        {
+          "title": "The exported PNG looks different from the canvas",
+          "body": "Compare code first, size second. A wrong digit recolors the coat; exporting at 1024 after previewing at 512 can make small details look sharper than you expected. Re-run the export checklist from the section above rather than adjusting color by eye."
+        },
+        {
+          "title": "Nothing here fixes it",
+          "body": "If the editor will not load at all, try another mobile browser — a very old or restricted in-app browser is the remaining known cause. If the tool itself produces a wrong result, tell the owner through the message form on [the contact page](/contact/) and include your fur code, the look you chose, and what you expected."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Short answers to the questions players ask before their first save. The pricing and privacy pages carry the full detail."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Gilla PFP Maker an official tool from the game?",
+      "answer": "No. Gilla PFP Maker is an independent fan tool run by its owner. It is not affiliated with, endorsed by, or connected to the game, its studio, or any content company behind it. The artwork it composes is an original licensed 2D ape artwork made for this editor, not the game's model, and the avatar you save is your own composition."
+    },
+    {
+      "question": "Is the editor really free, and what does the paid plan add?",
+      "answer": "The full editor on this page is free: no account, no watermark, no limits on how many avatars you save. What costs money is only the cloud AI lane — putting your fur-code ape into an AI-generated scene with a stronger cloud model, which your device cannot do. Those plans and their prices are on [the pricing page](/pricing/); the free editor never asks you to pay."
+    },
+    {
+      "question": "Does anything I do here get uploaded?",
+      "answer": "In the free editor, no. Your fur code, your look and your exported square PNG are processed and saved entirely on your own device, and the file never leaves your browser. Only a paid cloud AI generation sends your composition to the site's server to produce the scene version. The [privacy page](/privacy/) lists exactly what each path touches."
+    },
+    {
+      "question": "What devices and browsers does it work on?",
+      "answer": "Any reasonably recent browser on a phone, tablet or computer. The editor draws on a browser canvas without needing your device's 3D graphics support, which is why it loads on phones where three-dimensional avatar editors fail. The known edge cases — old in-app browsers and blocked download prompts — are covered in the mobile troubleshooting section above."
+    },
+    {
+      "question": "Where do I find my three-digit fur code?",
+      "answer": "It is the number the game shows for your ape's fur color, and most players already know it by heart. Type it into the field at the top of this page and compare the canvas color with your ape in the game before saving. If the two do not match, the code is mistyped — check it digit by digit rather than adjusting the color by eye."
+    },
+    {
+      "question": "How do I report a wrong result or suggest a feature?",
+      "answer": "Write to the owner through the message form on [the contact page](/contact/). For a wrong result, include your fur code, the pose, face, wear and scene you chose, the file size you exported, and what you expected to see instead — that is enough to reproduce the problem. Suggestions for new poses, wear items or scenes are welcome too, and feature requests get a straight answer about whether they fit the tool."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Gilla PFP Maker",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any modern web browser",
+    "description": "A free browser-based avatar editor that matches a three-digit fur code to its coat color, composes pose, face, wear and scene from an original licensed layered 2D ape artwork, previews the round crop, and exports a square PNG at 512 or 1024 pixels on the visitor's own device.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "The full 2D editor and PNG export are free with no account."
+    }
+  }
+}

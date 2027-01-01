@@ -1,0 +1,16 @@
+{
+  "name": "Gilla Pfp Maker",
+  "short_name": "Gilla Pfp Maker",
+  "description": "Enter your three-digit fur code, choose a look, preview the round crop, and save a square PNG on your device. Free, no account required.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#241711",
+  "theme_color": "#241711",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

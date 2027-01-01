@@ -1,0 +1,156 @@
+{
+  "title": "Gilla PFP Maker Pricing – Free Editor, Paid AI Extras",
+  "description": "Gilla PFP Maker pricing: the fur-code editor is free on your device, and paid plans add cloud AI scenes. Monthly, yearly and one-time packs from $5.",
+  "h1": "Gilla PFP Maker pricing",
+  "heroText": "The fur-code editor stays free: it runs on your own device with no sign-in. The plans below buy cloud generations: a stronger cloud model paints your ape into a finished scene from the same code — something a browser on your device cannot do.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Pick a monthly plan, a yearly plan, or a one-time pack. Prices in USD.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. The full editor: match any three-digit code, choose pose, face, wear and scene, and save a PNG at 512 or 1024 pixels. No sign-in, no count, no watermark."
+        },
+        {
+          "title": "AI Pro",
+          "body": "Your first month for $2.90 instead of $9, then $9 a month for 40 cloud ai generations a month. New customers only, cancel anytime."
+        },
+        {
+          "title": "AI Pro yearly",
+          "body": "$7.50 a month, save 17%, billed $90 yearly for 40 cloud ai generations a month."
+        },
+        {
+          "title": "AI Pack 10",
+          "body": "$5 once for 10 cloud ai generations. Credits never expire."
+        },
+        {
+          "title": "AI Pack 30",
+          "body": "$12 once for 30 cloud ai generations. Credits never expire — the best per-picture price here."
+        }
+      ]
+    },
+    {
+      "id": "buying",
+      "title": "Buying",
+      "body": "Each plan's button opens checkout through a verified payment provider. AI Pro renews monthly or yearly until you cancel; packs are one-time and do not renew."
+    },
+    {
+      "id": "compare",
+      "title": "What separates the plans",
+      "body": "The editor is the same everywhere; only the cloud generations differ.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "AI Pro",
+          "AI Pack 10 / 30"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$9/mo ($2.90 first month) or $90/yr"
+            ],
+            "status": "working",
+            "recordKey": "pricing-price",
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://consistentcharacterai.com/pricing"
+          },
+          {
+            "cells": [
+              "Cloud ai generations",
+              "None",
+              "40 a month"
+            ],
+            "status": "working",
+            "recordKey": "pricing-quota",
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://consistentcharacterai.com/pricing"
+          },
+          {
+            "cells": [
+              "Credits expire",
+              "—",
+              "At the end of each cycle"
+            ],
+            "status": "working",
+            "recordKey": "pricing-expiry",
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://consistentcharacterai.com/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-12-31"
+      }
+    },
+    {
+      "id": "try-free-first",
+      "title": "Try the free editor first",
+      "body": "You do not need a plan to make a profile picture. Match your fur code and save a PNG at [the editor](/) — pay only when you want the cloud-painted scenes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do my avatars show as a round preview in apps that want squares?",
+      "answer": "Most platforms crop avatars into circles. The editor composes the picture so the subject fits that round preview, and the square PNG you save keeps the safe margin around it."
+    },
+    {
+      "question": "What happens when I cancel AI Pro?",
+      "answer": "You keep your monthly 40 cloud ai generations until the end of the paid period, then the plan stops renewing. Your free editor access never changes. Cancel any time from your [account page](/account/)."
+    },
+    {
+      "question": "Do pack credits expire?",
+      "answer": "No. AI Pack 10 and AI Pack 30 credits never expire; they are spent one at a time, one credit per generation."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "If a cloud generation fails or a charge looks wrong, write to us through the [contact form](/contact/) with the details and we will make it right."
+    },
+    {
+      "question": "How do these prices compare with similar AI tools?",
+      "answer": "Similar AI character tools charge in the same monthly range for generation plans — see [ConsistentCharacterAI's pricing](https://consistentcharacterai.com/pricing) (as of 31 December 2026). This site keeps the editor free and sells only the cloud-painted scenes."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Gilla PFP Maker",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Web",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Pro",
+        "price": "9.00",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Pro yearly",
+        "price": "90.00",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Pack 10",
+        "price": "5.00",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "AI Pack 30",
+        "price": "12.00",
+        "priceCurrency": "USD"
+      }
+    ]
+  }
+}

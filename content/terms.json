@@ -1,0 +1,47 @@
+{
+  "title": "Terms of Use – Gilla PFP Maker",
+  "description": "The terms for using Gilla PFP Maker: an independent fan tool, a free on-device editor, paid cloud generations, and what the site is not responsible for.",
+  "h1": "Terms of Use",
+  "heroText": "By using Gilla PFP Maker you agree to these terms. The short version: use the tool for your own profile pictures, and treat it as what it is — a fan tool with no connection to the game's developers.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What the service is",
+      "body": "Gilla PFP Maker is an independent fan tool run by its owner. It matches a three-digit fur code to its color, composes a portrait from original licensed layered 2D ape artwork on your device, and encodes a PNG for local export to your own files."
+    },
+    {
+      "id": "paid-generations",
+      "title": "Paid cloud generations",
+      "body": "Cloud generations are sold as the plans on the [pricing page](/pricing/) describe: a monthly or yearly subscription with a monthly allowance, or one-time packs whose credits never expire. Subscriptions renew until cancelled; you can cancel any time from your [account page](/account/)."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the tool to make pictures for yourself. Do not use it to impersonate anyone, to misrepresent affiliation with the game's developers, or to resell generated images as official assets."
+    },
+    {
+      "id": "no-affiliation",
+      "title": "No affiliation",
+      "body": "Gilla PFP Maker is a fan work. It is not made by, endorsed by, sponsored by or affiliated with the developers or publishers of the game it draws from. All game names are used descriptively."
+    },
+    {
+      "id": "liability",
+      "title": "No warranty",
+      "body": "The service is provided as is. The owner is not liable for lost files, platform avatar changes, or anything that happens in your game account. Your saved pictures are local exports: keep your own copies."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use – Gilla PFP Maker",
+    "author": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    }
+  }
+}

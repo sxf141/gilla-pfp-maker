@@ -1,0 +1,120 @@
+{
+  "title": "Refund Policy – Gilla Pfp Maker",
+  "description": "How refunds work on Gilla Pfp Maker: cancel AI Pro anytime, refund windows for packs and unused first months, and how to ask for one.",
+  "h1": "Refund Policy",
+  "heroText": "Paid plans on this site are sold through a hosted checkout, and this page says plainly when money comes back and how to ask. If something went wrong with a charge, write to us through the form on the contact page and we will sort it out.",
+  "ctas": [
+    {
+      "label": "Ask for a refund",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-can-buy",
+      "title": "What you can pay for here",
+      "body": "The free picture maker runs in your browser and never asks for a payment, so nothing on this page concerns it. Money changes hands only when you buy AI generations, sold as a subscription or one-time packs.",
+      "items": [
+        {
+          "title": "AI Pro subscription",
+          "body": "$9 a month or $90 a year, 40 cloud AI generations a month. New customers pay $2.90 for the first month, then $9 a month. Cancel anytime."
+        },
+        {
+          "title": "AI Packs",
+          "body": "AI Pack 10 is $5 for 10 generations and AI Pack 30 is $12 for 30. One payment, credits that never expire."
+        }
+      ]
+    },
+    {
+      "id": "cancelling",
+      "title": "Cancelling AI Pro",
+      "body": "You can cancel whenever you like, and you do not need to give a reason. Cancelling stops the next charge; it does not delete anything you have already made.",
+      "steps": [
+        {
+          "title": "Cancel in your account",
+          "body": "Open your account page and end the subscription there. The plan stays active until the last day of the period you already paid for."
+        },
+        {
+          "title": "Keep what you made",
+          "body": "Avatars you downloaded stay yours. If you cancel with generations left in the month, they disappear when the paid period ends; unused pack credits never expire."
+        },
+        {
+          "title": "Refund of a renewal",
+          "body": "If a renewal charge went out and you meant to cancel, tell us within 14 days of the charge and we will refund it as long as you have not used generations from the new period."
+        }
+      ]
+    },
+    {
+      "id": "refund-eligibility",
+      "title": "When a refund applies",
+      "body": "We refund honest mistakes and purchases that did not work, and we ask only that you come to us in good time.",
+      "items": [
+        {
+          "title": "First month at $2.90",
+          "body": "Refundable in full within 14 days of purchase if you have not used any of that month's 40 AI generations."
+        },
+        {
+          "title": "Monthly and yearly renewals",
+          "body": "Refundable within 14 days of the charge if the new period's generations are unused."
+        },
+        {
+          "title": "Unused AI packs",
+          "body": "AI Pack 10 and AI Pack 30 are refundable in full within 14 days of purchase if none of the credits have been spent. Once a pack's credits are spent, in part or in full, that pack is not refundable."
+        },
+        {
+          "title": "Failed generations",
+          "body": "If a generation fails on our side, the credit goes back to your balance automatically. Tell us if it does not and we will restore it; failures do not need a refund request."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask for one",
+      "body": "Write through the message form on the contact page, the fastest way to reach the person who runs this site. Include the email address you paid with, the date and amount of the charge, and what you would like: a refund, a cancellation, or a restored credit.",
+      "steps": [
+        {
+          "title": "What to include",
+          "body": "The email on the purchase, the charge date and amount, and one line on what went wrong. For a failed generation, the date it happened is enough."
+        },
+        {
+          "title": "What happens next",
+          "body": "Approved refunds go back to the original payment method, usually within a few business days. If we need a detail from you, we ask once and act as soon as it arrives."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund after using some of my AI generations?",
+      "answer": "Partly used subscriptions are not refundable, and a pack is refundable only if none of its credits have been spent. If a generation itself failed, no refund is needed: the credit returns to your balance automatically, and you can ask us to restore any credit a failure took by mistake."
+    },
+    {
+      "question": "Does cancelling AI Pro give me my money back?",
+      "answer": "Cancelling stops the next charge and keeps the plan running to the end of the period you paid for; by itself it is not a refund of time already used. If a renewal charged and you meant to cancel, write within 14 days and we refund it while the new period's generations are unused."
+    },
+    {
+      "question": "How long does a refund take?",
+      "answer": "Approved refunds go back to the card or payment method you paid with, usually within a few business days after we confirm them. The hosted checkout processes the return; the site never holds your card details."
+    },
+    {
+      "question": "What about tax on a refund?",
+      "answer": "A refund returns the full amount you were charged, including any tax the checkout collected on the purchase. Nothing is subtracted."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy – Gilla Pfp Maker",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Gilla Pfp Maker"
+    },
+    "url": "https://site.example/refund/"
+  }
+}

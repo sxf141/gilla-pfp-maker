@@ -1,0 +1,42 @@
+{
+  "title": "Privacy Policy – Gilla PFP Maker",
+  "description": "What Gilla PFP Maker stores, sends and keeps: the free editor runs on your device with nothing uploaded, and what a paid cloud generation sends.",
+  "h1": "Privacy Policy",
+  "heroText": "Short version: the free editor runs entirely on your device and nothing is uploaded. Paid cloud generations and contact messages are the only things that reach our server.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-editor",
+      "title": "The free editor",
+      "body": "When you match a fur code and save a PNG, the picture is composed and encoded in your own browser. The file is a local export to your device. We never receive it, and we keep no copy. Try it on the [homepage](/)."
+    },
+    {
+      "id": "paid-cloud-generations",
+      "title": "Paid cloud generations",
+      "body": "A paid cloud generation sends the input you give it (your fur code and scene choice) to the site's server so a stronger cloud model can render it. Your input and the generated image are processed to deliver your result."
+    },
+    {
+      "id": "contact-messages",
+      "title": "Contact messages",
+      "body": "Messages you send through the form on the [contact page](/contact/) are kept so the owner can read and answer them. Do not include account passwords or payment details in a message."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "If this policy changes in a way that matters, the updated version is published on this page with a new date. See also the [terms](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy – Gilla PFP Maker",
+    "author": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Gilla PFP Maker"
+    }
+  }
+}

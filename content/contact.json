@@ -1,0 +1,42 @@
+{
+  "title": "Contact Gilla PFP Maker",
+  "description": "Write to the owner of Gilla PFP Maker through the message form: a wrong result, a missing feature, a billing question or a privacy request.",
+  "h1": "Contact",
+  "heroText": "The message form below is the way to reach the owner of Gilla PFP Maker. Messages are read by the site's owner, usually answered within a few days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One place for each kind of message.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the fur code you entered and the color or pose you expected. That is what we need to reproduce and fix it."
+        },
+        {
+          "title": "A billing question",
+          "body": "Include which plan you bought and roughly when, so we can find the charge."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you tried to make and what stopped you. Requests shape what gets built next."
+        },
+        {
+          "title": "Privacy requests",
+          "body": "Ask for your cloud generation history or contact messages to be deleted, and say which email you paid or wrote with."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We cannot help with your game account, in-game purchases, bans or technical problems inside the game itself — this site never touches game accounts. We also cannot take requests for other people's artwork or copyrighted characters."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact – Gilla PFP Maker"
+  }
+}
