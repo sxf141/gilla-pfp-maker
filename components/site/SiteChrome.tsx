@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation";
 import { Header, Footer, Brand } from "../Layout";
 import { siteConfig, type SiteConfig } from "../../lib/site-config";
 import { uiStringsFor } from "../../lib/ui-strings";
+import { AnalyticsTags } from "./AnalyticsTags";
 
 type NavLink = { label: string; href: string };
 
@@ -72,6 +73,8 @@ export function SiteFooter({ config = siteConfig }: { config?: SiteConfig } = {}
 export function SiteShell({ config, children }: { config?: SiteConfig; children: React.ReactNode }) {
   return (
     <>
+      {/* Production measurement: renders nothing, loads the configured tags once. */}
+      <AnalyticsTags />
       <SiteHeader config={config} />
       <main id="main">{children}</main>
       <SiteFooter config={config} />
