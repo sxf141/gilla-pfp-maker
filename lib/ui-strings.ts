@@ -175,7 +175,7 @@ const en = {
   closing: {
     title: "Your fur code, one exact coat.",
     line: "The editor on the home page saves your square PNG free — no account, no upload, no watermark.",
-    action: "Back to the editor",
+    action: "Save PNG in the editor",
   },
   samples: {
     sampleBadge: "Sample",

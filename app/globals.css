@@ -208,6 +208,14 @@
   gap: 16px;
   align-content: start;
 }
+/* The editor card stacks its own fields one per row in a 300px rail. Left to the
+   kit's wide-screen settings template (.ss-fields:not([data-columns]) gets a
+   label/control/value three-column grid from a container wider than 32rem), the
+   code row, hint text and preset chips fell into a 78px track — chips stacked
+   one per row and the tool loop ran 893px tall. Keep the rail single-column. */
+.ss-tool .ss-fields {
+  grid-template-columns: minmax(0, 1fr);
+}
 .ss-field-label {
   display: block;
   font-size: 14px;
@@ -423,7 +431,7 @@ textarea:hover {
   background: var(--surface-alt);
   color: var(--text);
   border-radius: 999px;
-  padding: 8px 14px;
+  padding: 10px 18px;
   font-size: 13.5px;
   font-weight: 600;
   min-height: 40px;
@@ -448,7 +456,7 @@ textarea:hover {
 
 /* More options fold. */
 .ss-tool-more {
-  margin-top: 18px;
+  margin-top: 12px;
   border-top: 1px solid var(--line);
 }
 .ss-tool-more summary {
@@ -573,6 +581,27 @@ textarea:hover {
 .ss-closing-action .ss-primary {
   width: auto;
   min-width: 220px;
+}
+
+/* Plan copy reads at a real measure: two cards per row on wide screens, so a
+   plan's sentences run 45–75 characters a line instead of the squeezed 33 of
+   four-up cards. The kit's auto-fit still lays the narrow widths out. */
+@media (min-width: 48rem) {
+  .ss-plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ss-plan-terms {
+    max-width: 30rem;
+  }
+}
+
+/* Tighter shared rhythm, so pages read in fewer screens without losing prose
+   (the home ran 8.0 screens at 1440px; the air between blocks, not the text,
+   was the extra). Section and group steps of the kit's scale, in this site's
+   own layer — app/frame.css is read-only geometry. */
+:root {
+  --ss-section: clamp(2rem, 1.1rem + 2.6vw, 2.75rem);
+  --ss-group: clamp(1.1rem, 0.85rem + 1vw, 1.4rem);
 }
 
 /* Fact cards (export facts) and the pricing paused note. */
